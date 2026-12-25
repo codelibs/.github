@@ -10,19 +10,33 @@ CodeLibs develops open-source software for search, machine learning and recommen
 | **Fione** | AutoML server: train a model from CSV, Excel, Parquet, documents or images, and use it over MCP, a REST API or the browser. | [GitHub](https://github.com/codelibs/fione) · [Website](https://fione.codelibs.org/) |
 | **Recotem** | Recipe-driven recommender systems: one YAML file, one model, one recommendation API. | [GitHub](https://github.com/codelibs/recotem) · [Website](https://recotem.org/) |
 
-## Popular libraries and plugins
+## Libraries used by Fess
 
-| Repository | What it is |
-|------------|------------|
-| [libdxfrw](https://github.com/codelibs/libdxfrw) | C++ library to read and write DXF files and to read DWG files |
+| Library | What it is |
+|---------|------------|
 | [jcifs](https://github.com/codelibs/jcifs) | SMB/CIFS client in Java |
-| [elasticsearch-dataformat](https://github.com/codelibs/elasticsearch-dataformat) | Elasticsearch plugin to download search results as CSV, Excel or Bulk JSON |
-| [elasticsearch-analysis-kuromoji-ipadic-neologd](https://github.com/codelibs/elasticsearch-analysis-kuromoji-ipadic-neologd) | Japanese analyzer for Elasticsearch: Kuromoji with the NEologd dictionary |
-| [ranklib](https://github.com/codelibs/ranklib) | Learning to rank algorithms |
-| [elasticsearch-cluster-runner](https://github.com/codelibs/elasticsearch-cluster-runner) | Runs an Elasticsearch cluster on a single JVM for development and testing |
-| [elasticsearch-minhash](https://github.com/codelibs/elasticsearch-minhash) | b-bit MinHash plugin for Elasticsearch |
-| [elasticsearch-dynarank](https://github.com/codelibs/elasticsearch-dynarank) | Elasticsearch plugin that re-ranks the top documents at search time |
+| [fess-crawler](https://github.com/codelibs/fess-crawler) | Crawler library for web and file systems |
+| [fess-suggest](https://github.com/codelibs/fess-suggest) | Suggestion library for Fess |
+| [fesen-httpclient](https://github.com/codelibs/fesen-httpclient) | HTTP REST client for OpenSearch and Elasticsearch |
+| [corelib](https://github.com/codelibs/corelib) | Java utility library shared by the CodeLibs projects |
+| [curl4j](https://github.com/codelibs/curl4j) | cURL-like HTTP client for Java |
+| [nekohtml](https://github.com/codelibs/nekohtml) | HTML parser and tag balancer |
+| [jhighlight](https://github.com/codelibs/jhighlight) | Syntax highlighting library in Java |
+| [sai](https://github.com/codelibs/sai) | JavaScript engine for the JVM, forked from Nashorn |
+| [spnego](https://github.com/codelibs/spnego) | Integrated Windows Authentication in Java |
+| [saml4j](https://github.com/codelibs/saml4j) | SAML 2.0 service provider library for Java |
 | [minhash](https://github.com/codelibs/minhash) | b-bit MinHash library for Java |
+
+## OpenSearch plugins used by Fess
+
+- [opensearch-analysis-fess](https://github.com/codelibs/opensearch-analysis-fess): analysis components used by Fess index mappings
+- [opensearch-analysis-extension](https://github.com/codelibs/opensearch-analysis-extension): character filters, tokenizers and token filters, mainly for Japanese text
+- [opensearch-configsync](https://github.com/codelibs/opensearch-configsync): distributes dictionaries and other configuration files to all cluster nodes
+- [opensearch-minhash](https://github.com/codelibs/opensearch-minhash): MinHash signatures for near-duplicate detection
+
+## Other libraries
+
+- [libdxfrw](https://github.com/codelibs/libdxfrw): C++ library to read and write DXF files and to read DWG files
 
 ## Community
 
