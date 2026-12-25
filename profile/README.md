@@ -1,29 +1,43 @@
 # CodeLibs Project
 
-CodeLibs develops open-source software, most of it around search.
+CodeLibs develops open-source software for search, machine learning and recommendation.
 
-## Fess: enterprise search server
+## Projects
 
-[Fess](https://github.com/codelibs/fess) is a search server you run yourself. It crawls web sites, file servers, databases and cloud services, and searches them through a web UI and a REST API. It is built on OpenSearch and licensed under Apache-2.0.
+| Project | What it is | Links |
+|---------|------------|-------|
+| **Fess** | Enterprise search server that crawls web sites, file servers, databases and cloud services. Built on OpenSearch. | [GitHub](https://github.com/codelibs/fess) · [Website](https://fess.codelibs.org/) · [Docker](https://github.com/codelibs/docker-fess) |
+| **Fione** | AutoML server: train a model from CSV, Excel, Parquet, documents or images, and use it over MCP, a REST API or the browser. | [GitHub](https://github.com/codelibs/fione) · [Website](https://fione.codelibs.org/) |
+| **Recotem** | Recipe-driven recommender systems: one YAML file, one model, one recommendation API. | [GitHub](https://github.com/codelibs/recotem) · [Website](https://recotem.org/) |
 
-[![Fess search results](https://fess.codelibs.org/_images/fess_search_result1.png)](https://github.com/codelibs/fess)
+## Libraries used by Fess
 
-- Website and documentation: [fess.codelibs.org](https://fess.codelibs.org/)
-- Docker images and installer: [docker-fess](https://github.com/codelibs/docker-fess)
-- Helm chart: [helm-charts](https://github.com/codelibs/helm-charts)
-- Command line client: [fessctl](https://github.com/codelibs/fessctl)
-- Themes: [fess-themes](https://github.com/codelibs/fess-themes)
-
-## Libraries
-
-| Project | What it is |
+| Library | What it is |
 |---------|------------|
+| [jcifs](https://github.com/codelibs/jcifs) | SMB/CIFS client in Java |
 | [fess-crawler](https://github.com/codelibs/fess-crawler) | Crawler library for web and file systems |
 | [fess-suggest](https://github.com/codelibs/fess-suggest) | Suggestion library for Fess |
-| [fesen-httpclient](https://github.com/codelibs/fesen-httpclient) | HTTP client for OpenSearch and Elasticsearch |
-| [jcifs](https://github.com/codelibs/jcifs) | SMB/CIFS client in Java |
-| [libdxfrw](https://github.com/codelibs/libdxfrw) | C++ library to read and write DXF and DWG files |
+| [fesen-httpclient](https://github.com/codelibs/fesen-httpclient) | HTTP REST client for OpenSearch and Elasticsearch |
+| [corelib](https://github.com/codelibs/corelib) | Java utility library shared by the CodeLibs projects |
+| [curl4j](https://github.com/codelibs/curl4j) | cURL-like HTTP client for Java |
+| [nekohtml](https://github.com/codelibs/nekohtml) | HTML parser and tag balancer |
+| [jhighlight](https://github.com/codelibs/jhighlight) | Syntax highlighting library in Java |
+| [sai](https://github.com/codelibs/sai) | JavaScript engine for the JVM, forked from Nashorn |
+| [spnego](https://github.com/codelibs/spnego) | Integrated Windows Authentication in Java |
+| [saml4j](https://github.com/codelibs/saml4j) | SAML 2.0 service provider library for Java |
+| [minhash](https://github.com/codelibs/minhash) | b-bit MinHash library for Java |
+
+## OpenSearch plugins used by Fess
+
+- [opensearch-analysis-fess](https://github.com/codelibs/opensearch-analysis-fess): analysis components used by Fess index mappings
+- [opensearch-analysis-extension](https://github.com/codelibs/opensearch-analysis-extension): character filters, tokenizers and token filters, mainly for Japanese text
+- [opensearch-configsync](https://github.com/codelibs/opensearch-configsync): distributes dictionaries and other configuration files to all cluster nodes
+- [opensearch-minhash](https://github.com/codelibs/opensearch-minhash): MinHash signatures for near-duplicate detection
+
+## Other libraries
+
+- [libdxfrw](https://github.com/codelibs/libdxfrw): C++ library to read and write DXF files and to read DWG files
 
 ## Community
 
-- Forum: [discuss.codelibs.org](https://discuss.codelibs.org/)
+- Forum for Fess, Fione and Recotem: [discuss.codelibs.org](https://discuss.codelibs.org/)
