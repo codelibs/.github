@@ -10,6 +10,8 @@ CodeLibs develops open-source software for search, machine learning and recommen
 | **Fione** | AutoML server: train a model from CSV, Excel, Parquet, documents or images, and use it over MCP, a REST API or the browser. | [GitHub](https://github.com/codelibs/fione) · [Website](https://fione.codelibs.org/) |
 | **Recotem** | Recipe-driven recommender systems: one YAML file, one model, one recommendation API. | [GitHub](https://github.com/codelibs/recotem) · [Website](https://recotem.org/) |
 
+If one of these projects is useful to you, a star on its repository helps others find it: [Fess](https://github.com/codelibs/fess) · [Fione](https://github.com/codelibs/fione) · [Recotem](https://github.com/codelibs/recotem)
+
 ## Libraries used by Fess
 
 | Library | What it is |
