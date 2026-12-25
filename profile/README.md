@@ -1,32 +1,28 @@
 # CodeLibs Project
 
-CodeLibs develops open-source software for search, machine learning and recommendation that you run on your own servers.
+CodeLibs develops open-source software for search, machine learning and recommendation.
 
 ## Projects
 
 | Project | What it is | Links |
 |---------|------------|-------|
-| **Fess** | Enterprise search server that crawls web sites, file servers, databases and cloud services. Built on OpenSearch. | [GitHub](https://github.com/codelibs/fess) · [Website](https://fess.codelibs.org/) |
+| **Fess** | Enterprise search server that crawls web sites, file servers, databases and cloud services. Built on OpenSearch. | [GitHub](https://github.com/codelibs/fess) · [Website](https://fess.codelibs.org/) · [Docker](https://github.com/codelibs/docker-fess) |
 | **Fione** | AutoML server: train a model from CSV, Excel, Parquet, documents or images, and use it over MCP, a REST API or the browser. | [GitHub](https://github.com/codelibs/fione) · [Website](https://fione.codelibs.org/) |
 | **Recotem** | Recipe-driven recommender systems: one YAML file, one model, one recommendation API. | [GitHub](https://github.com/codelibs/recotem) · [Website](https://recotem.org/) |
-| **Intaste** | AI-assisted search built on Fess that answers with citations to the search results. | [GitHub](https://github.com/codelibs/intaste) |
 
-## OpenSearch plugins and tools
+## Popular libraries and plugins
 
-- [opensearch-analysis-fess](https://github.com/codelibs/opensearch-analysis-fess) and [opensearch-analysis-extension](https://github.com/codelibs/opensearch-analysis-extension): analyzers, tokenizers and filters, mainly for Japanese and other CJK text
-- [opensearch-configsync](https://github.com/codelibs/opensearch-configsync): distributes dictionaries and other configuration files to all cluster nodes
-- [opensearch-minhash](https://github.com/codelibs/opensearch-minhash): MinHash signatures for near-duplicate detection
-- [opensearch-runner](https://github.com/codelibs/opensearch-runner): runs OpenSearch clusters on a single JVM for development and testing
-
-## Libraries
-
-| Library | What it is |
-|---------|------------|
+| Repository | What it is |
+|------------|------------|
+| [libdxfrw](https://github.com/codelibs/libdxfrw) | C++ library to read and write DXF files and to read DWG files |
 | [jcifs](https://github.com/codelibs/jcifs) | SMB/CIFS client in Java |
-| [libdxfrw](https://github.com/codelibs/libdxfrw) | C++ library to read and write DXF and DWG files |
-| [fess-crawler](https://github.com/codelibs/fess-crawler) | Crawler library for web and file systems |
-| [fesen-httpclient](https://github.com/codelibs/fesen-httpclient) | HTTP client for OpenSearch and Elasticsearch |
-| [corelib](https://github.com/codelibs/corelib) | Java utility library shared by the CodeLibs projects |
+| [elasticsearch-dataformat](https://github.com/codelibs/elasticsearch-dataformat) | Elasticsearch plugin to download search results as CSV, Excel or Bulk JSON |
+| [elasticsearch-analysis-kuromoji-ipadic-neologd](https://github.com/codelibs/elasticsearch-analysis-kuromoji-ipadic-neologd) | Japanese analyzer for Elasticsearch: Kuromoji with the NEologd dictionary |
+| [ranklib](https://github.com/codelibs/ranklib) | Learning to rank algorithms |
+| [elasticsearch-cluster-runner](https://github.com/codelibs/elasticsearch-cluster-runner) | Runs an Elasticsearch cluster on a single JVM for development and testing |
+| [elasticsearch-minhash](https://github.com/codelibs/elasticsearch-minhash) | b-bit MinHash plugin for Elasticsearch |
+| [elasticsearch-dynarank](https://github.com/codelibs/elasticsearch-dynarank) | Elasticsearch plugin that re-ranks the top documents at search time |
+| [minhash](https://github.com/codelibs/minhash) | b-bit MinHash library for Java |
 
 ## Community
 
