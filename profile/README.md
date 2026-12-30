@@ -9,8 +9,10 @@ CodeLibs develops open-source software for search, machine learning and recommen
 | **Fess** | Enterprise search server that crawls web sites, file servers, databases and cloud services. Built on OpenSearch. | [GitHub](https://github.com/codelibs/fess) · [Website](https://fess.codelibs.org/) · [Docker](https://github.com/codelibs/docker-fess) |
 | **Fione** | AutoML server: train a model from CSV, Excel, Parquet, documents or images, and use it over MCP, a REST API or the browser. | [GitHub](https://github.com/codelibs/fione) · [Website](https://fione.codelibs.org/) |
 | **Recotem** | Recipe-driven recommender systems: one YAML file, one model, one recommendation API. | [GitHub](https://github.com/codelibs/recotem) · [Website](https://recotem.org/) |
+| **shelfgate** | Storage gateway that serves ordinary directories over the Amazon S3 and Google Cloud Storage APIs: a bucket is a directory, an object is a file. | [GitHub](https://github.com/codelibs/shelfgate) |
+| **empros-agent** | Agent for Windows and Linux that watches directories and records created, changed and deleted files as CSV, TSV or JSON Lines. | [GitHub](https://github.com/codelibs/empros-agent) |
 
-If one of these projects is useful to you, a star on its repository helps others find it: [Fess](https://github.com/codelibs/fess) · [Fione](https://github.com/codelibs/fione) · [Recotem](https://github.com/codelibs/recotem)
+If one of these projects is useful to you, a star on its repository helps others find it: [Fess](https://github.com/codelibs/fess) · [Fione](https://github.com/codelibs/fione) · [Recotem](https://github.com/codelibs/recotem) · [shelfgate](https://github.com/codelibs/shelfgate) · [empros-agent](https://github.com/codelibs/empros-agent)
 
 ## Libraries used by Fess
 
